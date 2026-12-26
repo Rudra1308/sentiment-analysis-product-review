@@ -1,0 +1,29 @@
+{
+  "best_model": "Logistic Regression",
+  "comparison": {
+    "Multinomial Naive Bayes": {
+      "cv_f1_macro_mean": 0.3551,
+      "cv_f1_macro_std": 0.0107,
+      "test_accuracy": 0.9342,
+      "test_f1_macro": 0.3541,
+      "test_f1_weighted": 0.9046
+    },
+    "Logistic Regression": {
+      "cv_f1_macro_mean": 0.5123,
+      "cv_f1_macro_std": 0.0065,
+      "test_accuracy": 0.8637,
+      "test_f1_macro": 0.5183,
+      "test_f1_weighted": 0.8905
+    },
+    "Linear SVM (Calibrated)": {
+      "cv_f1_macro_mean": 0.4372,
+      "cv_f1_macro_std": 0.0145,
+      "test_accuracy": 0.9363,
+      "test_f1_macro": 0.4229,
+      "test_f1_weighted": 0.9117
+    }
+  },
+  "train_size": 27698,
+  "test_size": 6925,
+  "vocab_size": 5000
+}

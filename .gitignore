@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large raw Kaggle datasets (exceed GitHub size limits)
+data/*.csv
+!data/sample_amazon_reviews.csv
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db

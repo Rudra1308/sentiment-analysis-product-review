@@ -1,0 +1,64 @@
+{
+  "best_model": "Logistic Regression",
+  "accuracy": 0.8637,
+  "f1_macro": 0.5183,
+  "f1_weighted": 0.8905,
+  "classification_report": {
+    "negative": {
+      "precision": 0.282312925170068,
+      "recall": 0.5123456790123457,
+      "f1-score": 0.36403508771929827,
+      "support": 162.0
+    },
+    "neutral": {
+      "precision": 0.18132611637347767,
+      "recall": 0.44666666666666666,
+      "f1-score": 0.2579403272377286,
+      "support": 300.0
+    },
+    "positive": {
+      "precision": 0.978275627970129,
+      "recall": 0.8918458920006189,
+      "f1-score": 0.9330635370295427,
+      "support": 6463.0
+    },
+    "accuracy": 0.8636823104693141,
+    "macro avg": {
+      "precision": 0.4806382231712249,
+      "recall": 0.6169527458932104,
+      "f1-score": 0.5183463173288566,
+      "support": 6925.0
+    },
+    "weighted avg": {
+      "precision": 0.9274697346369009,
+      "recall": 0.8636823104693141,
+      "f1-score": 0.890504754108849,
+      "support": 6925.0
+    }
+  },
+  "comparison": {
+    "Multinomial Naive Bayes": {
+      "cv_f1_macro_mean": 0.3551,
+      "cv_f1_macro_std": 0.0107,
+      "test_accuracy": 0.9342,
+      "test_f1_macro": 0.3541,
+      "test_f1_weighted": 0.9046
+    },
+    "Logistic Regression": {
+      "cv_f1_macro_mean": 0.5123,
+      "cv_f1_macro_std": 0.0065,
+      "test_accuracy": 0.8637,
+      "test_f1_macro": 0.5183,
+      "test_f1_weighted": 0.8905
+    },
+    "Linear SVM (Calibrated)": {
+      "cv_f1_macro_mean": 0.4372,
+      "cv_f1_macro_std": 0.0145,
+      "test_accuracy": 0.9363,
+      "test_f1_macro": 0.4229,
+      "test_f1_weighted": 0.9117
+    }
+  },
+  "num_misclassified": 944,
+  "num_test_samples": 6925
+}
